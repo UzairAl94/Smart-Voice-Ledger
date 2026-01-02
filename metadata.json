@@ -1,0 +1,7 @@
+{
+  "name": "FinanceVoice - Smart Expense Logger",
+  "description": "A lightweight financial logger that uses AI to transcribe and categorize your expenses and income via voice commands.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
